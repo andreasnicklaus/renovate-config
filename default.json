@@ -18,5 +18,7 @@
     "rangeStrategy": "pin",
     "prCreation": "immediate"
   },
-  "osvVulnerabilityAlerts": true
+  "osvVulnerabilityAlerts": true,
+  "npmrc": "allow-remote=all",
+  "npmrcMerge": true
 }
